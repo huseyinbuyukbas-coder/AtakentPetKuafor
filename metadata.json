@@ -1,0 +1,6 @@
+{
+  "name": "Atakent Pet Kuaför",
+  "description": "Küçükçekmece Atakent Pet Kuaför & Pet Shop - Anestezisiz kedi tıraşı, köpek tıraşı, makas tıraşı ve özenli pet bakım hizmetleri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
